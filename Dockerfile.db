@@ -1,0 +1,6 @@
+# FULLSTACKAPP-MAIN/Dockerfile   ← 用于数据库镜像（若与后端冲突请改名 Dockerfile.db）
+FROM postgres:latest
+ENV POSTGRES_USER postgres
+ENV POSTGRES_PASSWORD postgres
+ENV POSTGRES_DB postgres
+ADD CreateDB.sql /docker-entrypoint-initdb.d/
